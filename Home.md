@@ -35,12 +35,15 @@ Without this entry both modules will get loaded and you will receive an error me
 * [Read to configure TFTP](https://github.com/chan-sccp/chan-sccp/wiki/setup-tftp-service)
 ** You will also need the following components: Firmware phones Language packs for phones. All this must be placed in the directory TFTP servers.
 * [Read to configure DHCP](https://github.com/chan-sccp/chan-sccp/wiki/setup-dhcp-service)
+
 6. Now you download the Scpp Manager ! 
+>
     cd /var/www/html/admin/modules/
     git clone https://github.com/PhantomVl/sccp_manager.git
     amportal chown
       or 
     fwconsole chown
+
 7. Install the Scpp Manager. 
    * Use GUI: Open "Admnn" -> "Module Admin". Fiend the module and follow the procedure of installation.
      If everything was done correctly - the Manager will be successfully installed.

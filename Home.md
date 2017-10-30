@@ -7,6 +7,7 @@ But, just begin now !
 
 
 
+
      cd /usr/src/
 
      git clone https://github.com/chan-sccp/chan-sccp.git chan-sccp

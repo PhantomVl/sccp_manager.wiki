@@ -6,7 +6,7 @@ But, just begin now !
 2. You'll need installed, and slightly preconfigured driver chain_sccp. [Page chain_sccp](https://github.com/chan-sccp/chan-sccp)
 
 
-
+>Sample
 
      cd /usr/src/
 

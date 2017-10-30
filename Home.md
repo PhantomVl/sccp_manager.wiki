@@ -7,13 +7,13 @@ But, just begin now !
 
 
 
-    cd /usr/src/
-    git clone https://github.com/chan-sccp/chan-sccp.git chan-sccp
-    cd chan-sccp
-    ./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate
-    make
-    make install
-    mysql -p asterisk < conf/mysql-v5_enum.sql
+     cd /usr/src/
+     git clone https://github.com/chan-sccp/chan-sccp.git chan-sccp
+     cd chan-sccp
+     ./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate
+     make
+     make install
+     mysql -p asterisk < conf/mysql-v5_enum.sql
 
 
 

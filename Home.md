@@ -20,14 +20,17 @@ But, just begin now !
 
 
 3. To make sure that the chan_sccp.so module can be loaded you have to make sure that chan_skinny.so does not get loaded, because the use the same port to listen on. You can do so by editing /etc/asterisk/modules.conf and inserting:
+>
 
-noload => chan_skinny.so
+    noload => chan_skinny.so
 
 Without this entry both modules will get loaded and you will receive an error message in the message log, stating that chan_sccp.so has failed to load.
 
 4. Restart Asterisk. It must be done now to problems with installation of basic functions does not prevent the configuration of the system. Do this in any of the following ways:
+
 * reboot machine.
 * *CLI> core restart now
+
 5. Now it is time to configure tftpd and dhcpd services.
 * [Read to configure TFTP](https://github.com/chan-sccp/chan-sccp/wiki/setup-tftp-service)
 ** You will also need the following components: Firmware phones Language packs for phones. All this must be placed in the directory TFTP servers.

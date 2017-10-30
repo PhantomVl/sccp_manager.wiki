@@ -4,6 +4,7 @@ But, just begin now !
 
 1. First, I hope that you have already performed the installation of Freepbx ? But for those who forget something: [the most simple installation](https://www.freepbx.org/downloads/freepbx-distro/) [Form source](https://wiki.freepbx.org/pages/viewpage.action?pageId=1048598)
 2. You'll need installed, and slightly preconfigured driver chain_sccp. [Page chain_sccp](https://github.com/chan-sccp/chan-sccp)
+
     cd /usr/src/
     git clone https://github.com/chan-sccp/chan-sccp.git chan-sccp
     cd chan-sccp
@@ -11,6 +12,7 @@ But, just begin now !
     make
     make install
     mysql -p asterisk < conf/mysql-v5_enum.sql
+
 3. To make sure that the chan_sccp.so module can be loaded you have to make sure that chan_skinny.so does not get loaded, because the use the same port to listen on. You can do so by editing /etc/asterisk/modules.conf and inserting:
 
 noload => chan_skinny.so

@@ -6,7 +6,9 @@ But, just begin now !
 2. You'll need installed, and slightly preconfigured driver chain_sccp. [Page chain_sccp](https://github.com/chan-sccp/chan-sccp)
 
 >a
+
      cd /usr/src/
+
      git clone https://github.com/chan-sccp/chan-sccp.git chan-sccp
      cd chan-sccp
      ./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate

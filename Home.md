@@ -45,7 +45,7 @@ Without this entry both modules will get loaded and you will receive an error me
 
 7. Install the Scpp Manager.
  
-   * Use GUI: Open "Admnn" -> "Module Admin". Fiend the module and follow the procedure of installation.
+   * Use GUI: Open "Admin" -> "Module Admin". Fiend the module and follow the procedure of installation.
      If everything was done correctly - the Manager will be successfully installed.
    * Use cli: 
 >

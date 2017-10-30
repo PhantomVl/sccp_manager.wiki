@@ -43,10 +43,14 @@ Without this entry both modules will get loaded and you will receive an error me
       or 
     fwconsole chown
 
-7. Install the Scpp Manager. 
+7. Install the Scpp Manager.
+ 
    * Use GUI: Open "Admnn" -> "Module Admin". Fiend the module and follow the procedure of installation.
      If everything was done correctly - the Manager will be successfully installed.
-   * Use cli:  amportal a ma install sccp_manager
+   * Use cli: 
+>
+    amportal a ma install sccp_manager
+
 8. Press button "Apply Config" in top-right corner.
 9. Now You Can begin start configuring your phone station:
 * open page "SCCP Connectivity" -> "Server Config". Change the settings according to your system. Save them.

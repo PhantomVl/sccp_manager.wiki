@@ -11,10 +11,9 @@ But, just begin now !
 
 >>cd chan-sccp
 
->>./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate
->>make
-
-        make install
+    ./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate
+    make
+    make install
     mysql -p asterisk < conf/mysql-v5_enum.sql
 
 

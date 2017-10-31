@@ -15,7 +15,7 @@ But, just begin now !
 * Preconfigure chan-sccp. 
     * Enough to do the following steps
 >
-     mysql -p asterisk < conf/mysql-v5_enum.sql
+     mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
 
 * Instal and configure tftpd services
     * [Read to configure TFTP](https://github.com/chan-sccp/chan-sccp/wiki/setup-tftp-service)

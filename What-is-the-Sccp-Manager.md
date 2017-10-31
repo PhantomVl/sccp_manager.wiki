@@ -1,4 +1,4 @@
-# The purpose of this project is to create a GUI for configuring the driver SCCP and additional services. 
+## The purpose of this project is to create a GUI for configuring the driver SCCP and additional services. 
 
 For correct operation of the phone requires the following service tftp, dhcpd, SCCP.
 At this stage the Manager is required installed and configured service : mysql - realtime, dhcp - set addresses, and phone settings, tftp - files configuration.

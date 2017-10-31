@@ -13,6 +13,10 @@ But, just begin now !
     * [Chain_sccp installation Guide](https://github.com/chan-sccp/chan-sccp/wiki/Building-and-Installation-Guide)
 
 * Preconfigure chan-sccp. 
+    * Enough to do the following steps
+>
+     mysql -p asterisk < conf/mysql-v5_enum.sql
+
 * Instal and configure tftpd services
     * [Read to configure TFTP](https://github.com/chan-sccp/chan-sccp/wiki/setup-tftp-service)
 * Instal and configure dhcpd services.

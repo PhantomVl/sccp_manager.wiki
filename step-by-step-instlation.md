@@ -41,6 +41,13 @@ Turn off Firewall or ...
     firewall-cmd --zone=public --add-port=2000/tcp --permanent
     firewall-cmd --zone=public --add-service=tftp --permanent
     firewall-cmd --zone=public --add-port=6970/tcp --permanent
+    firewall-cmd --zone=public --add-port=5060/udp --permanent
+    firewall-cmd --zone=public --add-port=5061/udp --permanent
+    firewall-cmd --zone=public --add-port=4569/udp --permanent
+    firewall-cmd --zone=public --add-port=5060/tcp --permanent
+    firewall-cmd --zone=public --add-port=5061/tcp --permanent
+    firewall-cmd --zone=public --add-port=5038/tcp --permanent
+    firewall-cmd --zone=public --add-port=10000-20000/udp --permanent
     firewall-cmd --reload
 
 #### 7. Now you download the Scpp Manager ! 

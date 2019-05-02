@@ -173,6 +173,7 @@ Go to asterisk web. Open page "Asterisk Modules"
     cp /usr/src/provision_sccp/etc/apache2/conf.d/tftpboot.conf /etc/httpd/conf.d/tftpboot.conf
     cp /var/www/html/admin/modules/sccp_manager/contrib/rewrite.rules /tftpboot/rewrite.rules
     cp /var/www/html/admin/modules/sccp_manager/contrib/index.cnf /tftpboot/index.cnf
-    yes |cp --force /var/www/html/admin/modules/sccp_manager/contrib/tftp.xinetd /etc/xinetd.d/tftp
+    mv /tftpboot/languages/Russian_Russia /tftpboot/languages/Russian_Russian_Federation
     chown -R asterisk. /tftpboot
+    yes |cp --force /var/www/html/admin/modules/sccp_manager/contrib/tftp.xinetd /etc/xinetd.d/tftp
 

@@ -177,3 +177,7 @@ Go to asterisk web. Open page "Asterisk Modules"
     chown -R asterisk. /tftpboot
     yes |cp --force /var/www/html/admin/modules/sccp_manager/contrib/tftp.xinetd /etc/xinetd.d/tftp
 
+Go to asterisk web. Open page "SCCP Connectivity -> Server Config"
+
+ * TFTP SERVER remapping support : Custom
+ * Click "Submit"

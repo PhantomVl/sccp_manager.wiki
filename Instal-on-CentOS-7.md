@@ -138,6 +138,9 @@ A few small modifications to Apache.
 
 ****Perform an asterisk web setup before proceeding.****
 ***
+Automatic Startup
+
+Please note you need to set up FreePBX to start asterisk (and it's associated services) on bootup. You can view an example systemd startup [script here](https://wiki.freepbx.org/display/FOP/Example+systemd+startup+script+for+FreePBX).
 
 ### Download and install Chan Sccp.
 
@@ -183,6 +186,7 @@ Go to asterisk web. Open page "SCCP Connectivity -> Server Config"
  * Click "Submit"
 
 ***
+
 ### Configure DHCP 
 manual (https://github.com/chan-sccp/chan-sccp/wiki/setup-dhcp-service)
 

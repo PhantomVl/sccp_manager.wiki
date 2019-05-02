@@ -73,10 +73,7 @@ Now that our MariaDB database is running, we want to run a simple security scrip
     libmad-devel libsamplerate libsamplerate-devel sox cdparanoia flac-devel id3lib id3lib-devel  \
     libid3tag libid3tag-devel libXmu-devel tftp tftp-server* xinetd* bind 
 
-### Asterisk 15
-
-    cd /usr/src
-    http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-15-current.tar.gz
+## Asterisk 15
 
 ### Compile and Install jansson
 
@@ -89,7 +86,7 @@ Now that our MariaDB database is running, we want to run a simple security scrip
     ./configure --libdir=/usr/lib64
     make && make install
 
-### Asterisk 15
+### Compile and Install Asterisk 15
 
     cd /usr/src
     http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-15-current.tar.gz
@@ -117,7 +114,9 @@ Now that our MariaDB database is running, we want to run a simple security scrip
     chown -R asterisk. /usr/lib64/asterisk
     chown -R asterisk. /var/www/
 
+## FreePBX
 ### Install and Configure FreePBX
+
 A few small modifications to Apache.
 
     sed -i 's/\(^upload_max_filesize = \).*/\120M/' /etc/php.ini

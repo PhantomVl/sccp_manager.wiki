@@ -137,9 +137,6 @@ A few small modifications to Apache.
     ./install -n
 
 ****Perform an asterisk web setup before proceeding.****
-Open page "Asterisk Modules"
-Add Excluded Modules	        : chan_skinny.so
-Add Manually Loaded Modules	: chan_sccp.so
 ***
 
 ### Download and install Chan Sccp.
@@ -150,10 +147,14 @@ Add Manually Loaded Modules	: chan_sccp.so
     ./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate
     make -j2 && make install && make reload
     mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
-    amportal restart
+
+Go to asterisk web. Open page "Asterisk Modules"
+* Add Excluded Modules	        : chan_skinny.so<br>
+* Add Manually Loaded Modules	        : chan_sccp.so
 
 ### Download and install Sccp Manager.
 
+    asterisk -rx "core reload now"
     cd /var/www/html/admin/modules/
     git clone https://github.com/PhantomVl/sccp_manager.git
     amportal chown

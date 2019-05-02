@@ -72,6 +72,8 @@ Now that our MariaDB database is running, we want to run a simple security scrip
     yum install -y install mpg321 lame sox bc mpg123* lame* sox* bc libao libao-devel libmad \
     libmad-devel libsamplerate libsamplerate-devel sox cdparanoia flac-devel id3lib id3lib-devel  \
     libid3tag libid3tag-devel libXmu-devel tftp tftp-server* xinetd* bind 
+    
+    yum install -y unixODBC unixODBC-devel libtool-ltdl libtool-ltdl-devel mysql-connector-odbc
 
 ## Asterisk 15
 
@@ -133,6 +135,12 @@ A few small modifications to Apache.
     cd freepbx
     ./start_asterisk start
     ./install -n
+
+****Perform an asterisk web setup before proceeding.****
+Open page "Asterisk Modules"
+Add Excluded Modules	        : chan_skinny.so
+Add Manually Loaded Modules	: chan_sccp.so
+***
 
 ### Download and install Chan Sccp.
 

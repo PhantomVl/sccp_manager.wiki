@@ -67,8 +67,92 @@ Now that our MariaDB database is running, we want to run a simple security scrip
 
     mysql_secure_installation
 
-### Install Additional Required Dependencies 2
+### Install Additional packadge
 
     yum install -y install mpg321 lame sox bc mpg123* lame* sox* bc libao libao-devel libmad \
     libmad-devel libsamplerate libsamplerate-devel sox cdparanoia flac-devel id3lib id3lib-devel  \
     libid3tag libid3tag-devel libXmu-devel tftp tftp-server* xinetd* bind 
+
+### Asterisk 15
+
+    cd /usr/src
+    http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-15-current.tar.gz
+
+### Compile and Install jansson
+
+    cd /usr/src
+    wget -O jansson.tar.gz https://github.com/akheron/jansson/archive/v2.10.tar.gz
+    tar vxfz jansson.tar.gz
+    rm -f jansson.tar.gz
+    cd jansson-*
+    autoreconf -i
+    ./configure --libdir=/usr/lib64
+    make && make install
+
+### Asterisk 15
+
+    cd /usr/src
+    http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-15-current.tar.gz
+    tar xvfz asterisk-14-current.tar.gz
+    rm -f asterisk-*-current.tar.gz
+    cd asterisk-*
+    contrib/scripts/install_prereq install
+    ./configure --libdir=/usr/lib64 --with-pjproject-bundled
+    contrib/scripts/get_mp3_source.sh
+    make menuselect
+
+#### After selecting 'Save & Exit' you can then continue
+
+    make
+    make install
+    make config
+    ldconfig
+    chkconfig asterisk off
+
+#### Set Asterisk ownership permissions.
+
+    chown asterisk. /var/run/asterisk
+    chown -R asterisk. /etc/asterisk
+    chown -R asterisk. /var/{lib,log,spool}/asterisk
+    chown -R asterisk. /usr/lib64/asterisk
+    chown -R asterisk. /var/www/
+
+### Install and Configure FreePBX
+A few small modifications to Apache.
+
+    sed -i 's/\(^upload_max_filesize = \).*/\120M/' /etc/php.ini
+    sed -i 's/^\(User\|Group\).*/\1 asterisk/' /etc/httpd/conf/httpd.conf
+    sed -i 's/AllowOverride None/AllowOverride All/' /etc/httpd/conf/httpd.conf
+    systemctl restart httpd.service
+
+### Download and install FreePBX.
+
+    cd /usr/src
+    wget http://mirror.freepbx.org/modules/packages/freepbx/freepbx-14.0-latest.tgz
+    tar xfz freepbx-14.0-latest.tgz
+    rm -f freepbx-14.0-latest.tgz
+    cd freepbx
+    ./start_asterisk start
+    ./install -n
+
+### Download and install Chan Sccp.
+
+    cd /usr/src
+    git clone https://github.com/chan-sccp/chan-sccp.git chan-sccp
+    cd chan-sccp
+    ./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate
+    make -j2 && make install && make reload
+    mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
+    amportal restart
+
+### Download and install Sccp Manager.
+
+    cd /var/www/html/admin/modules/
+    git clone https://github.com/PhantomVl/sccp_manager.git
+    amportal chown
+    amportal a ma install sccp_manager
+
+### Download and install Provision Sccp.
+
+    cd /usr/src
+    https://github.com/dkgroot/provision_sccp.git

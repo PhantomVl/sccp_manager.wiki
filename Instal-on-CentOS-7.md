@@ -179,5 +179,12 @@ Go to asterisk web. Open page "Asterisk Modules"
 
 Go to asterisk web. Open page "SCCP Connectivity -> Server Config"
 
- * TFTP SERVER remapping support : Custom
+ * TFTP SERVER remapping support : "Provision"
  * Click "Submit"
+
+***
+### Configure DHCP 
+
+### Configure Named (Bind)
+
+****

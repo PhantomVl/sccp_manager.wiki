@@ -163,4 +163,15 @@ Go to asterisk web. Open page "Asterisk Modules"
 ### Download and install Provision Sccp.
 
     cd /usr/src
-    https://github.com/dkgroot/provision_sccp.git
+    git clone https://github.com/dkgroot/provision_sccp.git
+    mkdir /tftpboot
+    cp -R /usr/src/provision_sccp/tftpboot/firmware /tftpboot/firmware
+    cp -R /usr/src/provision_sccp/tftpboot/ringtones /tftpboot/ringtones
+    cp -R /usr/src/provision_sccp/tftpboot/wallpapers /tftpboot/Desktops
+    cp -R /usr/src/provision_sccp/tftpboot/locales/languages /tftpboot/languages
+    cp /usr/src/provision_sccp/tftpboot/index.php /tftpboot/index.php
+    cp /usr/src/provision_sccp/etc/apache2/conf.d/tftpboot.conf /etc/httpd/conf.d/tftpboot.conf
+    cp /var/www/html/admin/modules/sccp_manager/contrib/rewrite.rules /tftpboot/rewrite.rules
+    cp /var/www/html/admin/modules/sccp_manager/contrib/index.cnf /tftpboot/index.cnf
+    cp /var/www/html/admin/modules/sccp_manager/contrib/tftp.xinetd /etc/xinetd.d/tftp
+

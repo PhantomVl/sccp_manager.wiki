@@ -192,4 +192,7 @@ manual (https://github.com/chan-sccp/chan-sccp/wiki/setup-dhcp-service)
 
 ### Configure Named (Bind)
 
+    service named start
+    chkconfig named on
+
 ****

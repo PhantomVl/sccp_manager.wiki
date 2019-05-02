@@ -71,7 +71,7 @@ Now that our MariaDB database is running, we want to run a simple security scrip
 
     yum install -y install mpg321 lame sox bc mpg123* lame* sox* bc libao libao-devel libmad \
     libmad-devel libsamplerate libsamplerate-devel sox cdparanoia flac-devel id3lib id3lib-devel  \
-    libid3tag libid3tag-devel libXmu-devel tftp tftp-server* xinetd* bind dhcp
+    libid3tag libid3tag-devel libXmu-devel tftp tftp-server* xinetd* bind bind-utils dhcp 
     
     yum install -y unixODBC unixODBC-devel libtool-ltdl libtool-ltdl-devel mysql-connector-odbc
 

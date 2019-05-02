@@ -90,7 +90,7 @@ Now that our MariaDB database is running, we want to run a simple security scrip
 
     cd /usr/src
     wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-15-current.tar.gz
-    tar xvfz asterisk-14-current.tar.gz
+    tar xvfz asterisk-15-current.tar.gz
     rm -f asterisk-*-current.tar.gz
     cd asterisk-*
     contrib/scripts/install_prereq install

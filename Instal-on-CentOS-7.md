@@ -174,4 +174,5 @@ Go to asterisk web. Open page "Asterisk Modules"
     cp /var/www/html/admin/modules/sccp_manager/contrib/rewrite.rules /tftpboot/rewrite.rules
     cp /var/www/html/admin/modules/sccp_manager/contrib/index.cnf /tftpboot/index.cnf
     cp /var/www/html/admin/modules/sccp_manager/contrib/tftp.xinetd /etc/xinetd.d/tftp
+    chown -R asterisk. /tftpboot
 

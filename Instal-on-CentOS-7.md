@@ -67,6 +67,16 @@ Now that our MariaDB database is running, we want to run a simple security scrip
 
     mysql_secure_installation
 
+Increase Mysql Group Concat Max.Length
+
+    cd /etc/
+    nano my.cnf
+
+And add the following line below [mysqld] as shown below
+
+    [mysql]
+    group_concat_max_len = 8192
+
 ### Install Additional packadge
 
     yum install -y install mpg321 lame sox bc mpg123* lame* sox* bc libao libao-devel libmad \

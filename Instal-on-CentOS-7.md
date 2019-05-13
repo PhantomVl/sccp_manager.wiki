@@ -27,6 +27,7 @@ Update Your System
     firewall-cmd --zone=public --add-port=5061/tcp --permanent
     firewall-cmd --zone=public --add-port=5038/tcp --permanent
     firewall-cmd --zone=public --add-port=10000-20000/udp --permanent
+    firewall-cmd --zone=public --add-service=ntp --permanent 
     firewall-cmd --reload
 ### Install Additional Required Dependencies
 
@@ -81,7 +82,7 @@ And add the following line below [mysqld] as shown below
 
     yum install -y install mpg321 lame sox bc mpg123* lame* sox* bc libao libao-devel libmad \
     libmad-devel libsamplerate libsamplerate-devel sox cdparanoia flac-devel id3lib id3lib-devel  \
-    libid3tag libid3tag-devel libXmu-devel tftp tftp-server* xinetd* bind bind-utils dhcp 
+    libid3tag libid3tag-devel libXmu-devel tftp tftp-server* xinetd* bind bind-utils dhcp ntp
     
     yum install -y unixODBC unixODBC-devel libtool-ltdl libtool-ltdl-devel mysql-connector-odbc
 
@@ -204,5 +205,21 @@ manual (https://github.com/chan-sccp/chan-sccp/wiki/setup-dhcp-service)
 
     service named start
     chkconfig named on
+
+### Configure NTP
+
+/etc/ntp.conf
+
+    # line 18: add the network range you allow to receive requests
+    restrict 10.0.0.0 mask 255.255.255.0 nomodify notrap
+    # change servers for synchronization
+    server 0.pool.ntp.org
+    server 1.pool.ntp.org
+    server 2.pool.ntp.org
+
+    systemctl start ntpd 
+    systemctl enable ntpd 
+    ntpq -p
+
 
 ****

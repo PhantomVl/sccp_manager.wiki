@@ -158,7 +158,7 @@ Please note you need to set up FreePBX to start asterisk (and it's associated se
     cd /usr/src
     git clone https://github.com/chan-sccp/chan-sccp.git chan-sccp
     cd chan-sccp
-    ./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate
+    ./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate --enable-video
     make -j2 && make install && make reload
     mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
 

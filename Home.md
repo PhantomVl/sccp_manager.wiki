@@ -48,4 +48,4 @@ But, just begin now !
        * [User Rouming](https://github.com/PhantomVl/sccp_addons) - Allows you to create roaming users
        * [TFTP SERVER "Provision"](https://github.com/dkgroot/provision_sccp) - The project allows you to turn the garbage in the \tftpboot directory into something acceptable for work
        * Hotline - Enabling this option allows you to see all sccp devices. This is convenient in the configuration phase, but not safe in everyday use.
-       * Support SIP device - Prepare configuration for cisco sip devices. This is a new experimental option.
+       * [Support SIP device](https://github.com/PhantomVl/sccp_manager/wiki/Cisco-SIP) - Prepare configuration for cisco sip devices. This is a new experimental option.

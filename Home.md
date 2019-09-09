@@ -41,3 +41,11 @@ But, just begin now !
    * open page "SCCP Connectivity" -> "Server Config". Change the settings according to your system. Save them.
    * open page "SCCP Connectivity" -> "System Parameters".  Make sure that the model of your phone displayed in the device list, and they are not marked in red.
    * The next step will be the creation of telephone numbers fore SCCP. open page "SCCP Connectivity" -> "Phones Manager"
+
+* Extra settings
+   * open page "SCCP Connectivity" -> "System Parameters": 
+       * SCCP Config Mode - Mode selection display configuration
+       * [User Rouming](https://github.com/PhantomVl/sccp_addons) - Allows you to create roaming users
+       * [TFTP SERVER "Provision"](https://github.com/dkgroot/provision_sccp) - The project allows you to turn the garbage in the \tftpboot directory into something acceptable for work
+       * Hotline - Enabling this option allows you to see all sccp devices. This is convenient in the configuration phase, but not safe in everyday use.
+       * Support SIP device - Prepare configuration for cisco sip devices. This is a new experimental option.
